@@ -1,4 +1,5 @@
-# Todo App
+Projet réalisé en binôme par:
+LOKOSSI Hermione et METE-DEQUENO Astride# Todo App
 
 Application Android de gestion de tâches (liste de choses à faire), écrite en **Kotlin** avec les **Views / layouts XML** et le **View Binding**.
 
